@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Change App</title>
+</head>
+
+<body>
+    <div>
+        <h1>Color Change App</h1>
+        <p>Click the button to change the background color:</p>
+        <button id="red">Red</button>
+        <button id="green">Green</button>
+        <button id="blue">Blue</button>
+
+        <script>
+            document.getElementById('red').addEventListener('click', () => {
+                document.body.style.backgroundColor = 'red';
+            })
+
+            document.getElementById('green').addEventListener('click', () => {
+                document.body.style.backgroundColor = 'green';
+            })
+
+            document.getElementById('blue').addEventListener('click', () => {
+                document.body.style.backgroundColor = 'blue';
+            })
+        </script>
+    </div>
+</body>
+
+</html>
